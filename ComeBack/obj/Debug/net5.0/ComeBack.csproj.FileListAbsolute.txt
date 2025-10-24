@@ -1,0 +1,16 @@
+D:\Users\user\source\repos\ComeBack\ComeBack\bin\Debug\net5.0\ComeBack.exe
+D:\Users\user\source\repos\ComeBack\ComeBack\bin\Debug\net5.0\ComeBack.deps.json
+D:\Users\user\source\repos\ComeBack\ComeBack\bin\Debug\net5.0\ComeBack.runtimeconfig.json
+D:\Users\user\source\repos\ComeBack\ComeBack\bin\Debug\net5.0\ComeBack.runtimeconfig.dev.json
+D:\Users\user\source\repos\ComeBack\ComeBack\bin\Debug\net5.0\ComeBack.dll
+D:\Users\user\source\repos\ComeBack\ComeBack\bin\Debug\net5.0\ref\ComeBack.dll
+D:\Users\user\source\repos\ComeBack\ComeBack\bin\Debug\net5.0\ComeBack.pdb
+D:\Users\user\source\repos\ComeBack\ComeBack\obj\Debug\net5.0\ComeBack.csproj.AssemblyReference.cache
+D:\Users\user\source\repos\ComeBack\ComeBack\obj\Debug\net5.0\ComeBack.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\user\source\repos\ComeBack\ComeBack\obj\Debug\net5.0\ComeBack.AssemblyInfoInputs.cache
+D:\Users\user\source\repos\ComeBack\ComeBack\obj\Debug\net5.0\ComeBack.AssemblyInfo.cs
+D:\Users\user\source\repos\ComeBack\ComeBack\obj\Debug\net5.0\ComeBack.csproj.CoreCompileInputs.cache
+D:\Users\user\source\repos\ComeBack\ComeBack\obj\Debug\net5.0\ComeBack.dll
+D:\Users\user\source\repos\ComeBack\ComeBack\obj\Debug\net5.0\ref\ComeBack.dll
+D:\Users\user\source\repos\ComeBack\ComeBack\obj\Debug\net5.0\ComeBack.pdb
+D:\Users\user\source\repos\ComeBack\ComeBack\obj\Debug\net5.0\ComeBack.genruntimeconfig.cache
